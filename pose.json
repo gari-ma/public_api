@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "category": "standing",
+    "image": "https://example.com/images/standing/standing_001.jpg"
+  },
+  {
+    "id": 2,
+    "category": "standing",
+    "image": "https://example.com/images/standing/standing_002.jpg"
+  },
+  {
+    "id": 3,
+    "category": "sitting",
+    "image": "https://example.com/images/sitting/sitting_001.jpg"
+  },
+  {
+    "id": 4,
+    "category": "sitting",
+    "image": "https://example.com/images/sitting/sitting_002.jpg"
+  },
+  {
+    "id": 5,
+    "category": "kneeling",
+    "image": "https://example.com/images/kneeling/kneeling_001.jpg"
+  },
+  {
+    "id": 6,
+    "category": "lying",
+    "image": "https://example.com/images/lying/lying_001.jpg"
+  },
+  {
+    "id": 7,
+    "category": "action",
+    "image": "https://example.com/images/action/action_001.jpg"
+  },
+  {
+    "id": 8,
+    "category": "couple",
+    "image": "https://example.com/images/couple/couple_001.jpg"
+  }
+]
